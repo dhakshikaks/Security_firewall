@@ -4,12 +4,6 @@
 
 Implementation codename: ActionGuard
 
-[![ci](https://github.com/rvdharani-612/CYB02/actions/workflows/tests.yml/badge.svg)](https://github.com/rvdharani-612/CYB02/actions/workflows/tests.yml)
-![coverage 97%](https://img.shields.io/badge/coverage-97%25-brightgreen)
-![python 3.12 | 3.13](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue)
-![mypy strict](https://img.shields.io/badge/mypy-strict-blue)
-![ruff](https://img.shields.io/badge/lint-ruff-blue)
-
 ## Problem → Solution
 
 Every sentence of the problem statement and the scenario, and where it is handled. Code paths are under
